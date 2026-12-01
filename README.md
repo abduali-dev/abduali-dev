@@ -24,10 +24,10 @@ I'm a developer and cybersecurity learner interested in **Linux, operating syste
 </p>
 
 <!-- ACCOUNT_AGE_START -->
-**Joined GitHub:** 25 Nov 2026  
-**Account age:** This counter is filled automatically after the profile repository is published.
+**Joined GitHub:** 25 Nov 2026 at 13:34 UTC  
+**Account age:** 6 days, 3 hours
 
-<sub>The age counter measures time since account creation, not hours spent coding. It refreshes hourly from GitHub's public API (UTC).</sub>
+<sub>Automatically refreshed hourly by GitHub Actions. Elapsed time is calculated from GitHub's public `created_at` timestamp (UTC); it is not coding time.</sub>
 <!-- ACCOUNT_AGE_END -->
 
 ## 💻 Languages & technologies
