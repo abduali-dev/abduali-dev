@@ -25,7 +25,7 @@ I'm a developer and cybersecurity learner interested in **Linux, operating syste
 
 <!-- ACCOUNT_AGE_START -->
 **Joined GitHub:** 25 Nov 2026 at 13:34 UTC  
-**Account age:** 15 days, 3 hours
+**Account age:** 15 days, 5 hours
 
 <sub>Automatically refreshed hourly by GitHub Actions. Elapsed time is calculated from GitHub's public `created_at` timestamp (UTC); it is not coding time.</sub>
 <!-- ACCOUNT_AGE_END -->
